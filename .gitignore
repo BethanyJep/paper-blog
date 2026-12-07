@@ -11,3 +11,4 @@ resources/_gen/
 .impeccable/questions/
 .impeccable/hook.cache.json
 __pycache__/
+node_modules/

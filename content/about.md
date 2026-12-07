@@ -24,13 +24,10 @@ Global Mentorship Initiative.
 
 ## Beyond the browser
 
-Nature, running, art, play, and a little adventure: these belong here just as
-much as the technical work. I love exploring things, being outdoors, and leaving
-room for whimsy.
+Outside my day-to-day work, I love exploring things, being outdoors, and leaving room for whimsy.
 
-My [photo collection](/exploring/) holds some of those moments. My
-[writing](/archives/) makes room for reflections on life and everything in
-between.
+My [photo collection](/exploring/) holds some of those moments and my
+[writing](/archives/) helps me create reflections on life and everything in between.
 
 ## Let's connect
 

@@ -31,7 +31,8 @@ all my musings are here.
 ## Adopt the site
 
 ### Prerequisites
-- [Hugo Extended](https://gohugo.io/getting-started/installing/) (v0.147.9+)
+- [Node.js and npm](https://nodejs.org/)
+- Python 3 (for the test suite)
 
 ### Local development
 
@@ -39,9 +40,12 @@ all my musings are here.
 ```git clone https://github.com/bethanyjep/paper-blog.git ```
 2. Navigate to the folder:
 ```cd paper-blog```
-3. Start development server: 
-```hugo server -D```
-4. Build for production: ```hugo```
+3. Install the project-local Hugo binary and dependencies:
+```npm ci```
+4. Start the development server:
+```npm run serve```
+5. Build for production:
+```npm run build```
 
 ### Project Structure
 ```
@@ -83,10 +87,10 @@ not an audio recording or a simulated camera permission flow.
 
 ### Validation
 
-Run `python3 -m unittest discover -s tests`. The checks build minified production
-output into a temporary directory and verify navigation, local homepage links
-and images, About copy, Content dates, and series URLs. Requires Hugo and Python 3;
-no additional Python packages are needed.
+Run `npm test`. The checks use the project-local Hugo binary to build minified
+production output into a temporary directory and verify navigation, local homepage
+links and images, About copy, Content dates, and series URLs. No additional Python
+packages are needed.
 
 ## License
 

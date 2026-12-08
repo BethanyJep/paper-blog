@@ -1,0 +1,17 @@
+{
+  "name": "paper-blog",
+  "private": true,
+  "scripts": {
+    "build": "hugo --gc --minify",
+    "serve": "hugo server -D",
+    "test": "python3 -m unittest discover -s tests"
+  },
+  "devDependencies": {
+    "hugo-extended": "0.147.9"
+  },
+  "overrides": {
+    "careful-downloader": {
+      "decompress": "npm:@xhmikosr/decompress@11.1.4"
+    }
+  }
+}
